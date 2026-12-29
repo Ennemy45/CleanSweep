@@ -4,13 +4,6 @@
 
 **Быстрый и безопасный очиститель временных файлов и кэша Windows в 1 клик**
 
-[![Platform](https://shields.io)](https://github.com)
-[![Python](https://shields.io)](https://python.org)
-[![Part of SioTools](https://shields.io)](https://github.com)
-[![Telegram](https://shields.io)](https://t.me)
-
-[📥 Скачать .exe](https://github.com) • [⚡ Все утилиты в SioTools](https://github.com)
-
 </div>
 
 ---
@@ -31,12 +24,6 @@
 
 ---
 
-## 🚀 Запуск
-
-1. Скачайте **`CleanSweep.exe`** из раздела [Releases](https://github.com).
-2. Запустите файл (программа автоматически запросит права администратора для доступа к системным папкам).
-
----
 
 <div align="center">
 
