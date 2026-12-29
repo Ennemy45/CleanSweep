@@ -27,6 +27,6 @@
 
 <div align="center">
 
-Часть экосистемы **[⚡ SioTools](https://github.com)** 
+Часть экосистемы **[⚡ SioTools](https://github.com)**
 
 </div>
